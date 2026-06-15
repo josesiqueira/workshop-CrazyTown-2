@@ -6,3 +6,5 @@ We'll cover sub-agents, custom skills, loops, planning mode, phased implementati
 Format: ~30 min presentation + ~20 min guided hands-on, interleaved throughout.
 
 **Location**: Crazy Town, Tampere, Finland Date: 29.04.2026 at 15:00 – 16:00
+
+This is the second workshop, there are 3 in total.
